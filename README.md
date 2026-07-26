@@ -2,7 +2,7 @@
 
 A cozy desktop weather app built with Electron.js, featuring a cute animated character that reacts to the current weather.
 
-![Good Night](night-1.png)
+![Good Night](assets/night-1.png)
 
 ## Description
 
@@ -21,8 +21,8 @@ This was a "vibe coding" project — built in VS Code, experimenting and iterati
 
 ## Preview
 
-![Character Animation 1](night-1.png)
-![Character Animation 2](night-2.png)
+![Character Animation 1](assets/night-1.png)
+![Character Animation 2](assets/night-2.png)
 
 ## Tech Stack
 
