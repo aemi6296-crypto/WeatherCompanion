@@ -2,7 +2,9 @@
 
 A cozy desktop weather app built with Electron.js, featuring a cute animated character that reacts to the current weather.
 
-![Good Night](assets/night-1.png)
+<p align="center">
+  <img src="assets/rainy-1.png" width="250">
+</p>
 
 ## Description
 
