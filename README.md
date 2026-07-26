@@ -8,7 +8,7 @@ A cozy desktop weather app built with Electron.js, featuring a cute animated cha
 
 ## Description
 
-Weather Companion is a simple desktop application that shows the current weather for a location using live data from the OpenWeatherMap API. What makes it different from a typical weather app is the animated character on screen — she changes her mood and pose based on what the weather actually is outside (sunny, rainy, night time, and so on), and she even blinks! It turns checking the weather into something a little more fun than just reading numbers off a screen.
+Weather Companion is a simple desktop application that shows the current weather for a location using live data from the OpenWeatherMap API. What makes it different from a typical weather app is the animated character on screen — she changes her mood and pose based on what the weather actually is outside (sunny, rainy, night time, and so on), and she even blinks! It turns checking the weather into something a little more fun than just reading numbers off a screen. Alongside the animated character, she also displays the current temperature right on screen.
 
 This was a "vibe coding" project — built in VS Code, experimenting and iterating as I went rather than planning out every detail in advance. The character assets and animation frames were designed in **Figma**. It was a great way to get hands-on with Electron and get a real desktop app running on my own machine.
 
