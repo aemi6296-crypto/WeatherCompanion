@@ -21,9 +21,10 @@ This was a "vibe coding" project — built in VS Code, experimenting and iterati
 
 ## Preview
 
-![Character Animation 1](assets/night-1.png)
-![Character Animation 2](assets/night-2.png)
-
+<p align="center">
+  <img src="assets/night-1.png" width="200">
+  <img src="assets/night-2.png" width="200">
+</p>
 ## Tech Stack
 
 - **Electron.js** — for packaging the app as a desktop application
