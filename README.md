@@ -1,223 +1,159 @@
 <div align="center">
 
-# ☁️🌸 Weather Companion 🌸☁️
+<img src="assets/morning-1.png" width="180" alt="Weather Companion character">
 
-### *your tiny desktop buddy who tells you the weather (and blinks at you!)* 👀💕
+# Weather Companion
 
-<img src="assets/rainy-1.png" width="260">
+**A desktop weather app with an animated companion that reacts to real-time weather conditions.**
 
-<br>
+[![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![OpenWeatherMap](https://img.shields.io/badge/API-OpenWeatherMap-EB6E4B?style=flat-square)](https://openweathermap.org/api)
+[![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/)
+[![License](https://img.shields.io/badge/license-see%20LICENSE-blue?style=flat-square)](LICENSE)
 
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![OpenWeatherMap](https://img.shields.io/badge/OpenWeatherMap-EB6E4B?style=for-the-badge&logo=openweathermap&logoColor=white)
-
-![Made with love](https://img.shields.io/badge/made%20with-💖%20%26%20vibes-ffb6c1?style=flat-square)
-![Status](https://img.shields.io/badge/status-cozy%20%26%20working-b5ead7?style=flat-square)
-![Platform](https://img.shields.io/badge/platform-desktop-c7ceea?style=flat-square)
+[Overview](#overview) • [Preview](#preview) • [Features](#features) • [Getting Started](#getting-started) • [Project Structure](#project-structure) • [License](#license)
 
 </div>
-
-<br>
 
 ---
 
-## 🌷 What is this?
+## Overview
 
-<table>
-<tr>
-<td>
+**Weather Companion** is a lightweight desktop application built with **Electron.js** that displays live weather data from the **OpenWeatherMap API**.
 
-💭 **Weather Companion** is a cozy little desktop app that shows the current weather using **live data** from the OpenWeatherMap API.
+Instead of presenting weather as plain numbers, the app features an illustrated character whose appearance and pose change according to current conditions — morning, cloudy, rainy, or night. Subtle idle animations such as blinking make the interface feel alive, while the current temperature is shown alongside the character.
 
-But it's not just numbers on a screen! 🙅‍♀️📊
+The project explores how an external data source can drive an expressive, animated user interface rather than a conventional data display.
 
-There's a **cute animated girl** living inside the app who changes her **mood and pose** depending on the weather outside — sunny ☀️, rainy 🌧️, night time 🌙 and more. She even **blinks** 👁️✨ and shows you the temperature right on screen 🌡️
-
-> *checking the weather, but make it adorable* 🎀
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🎀 Features
-
-<table>
-<tr>
-<td align="center" width="25%">
-<h3>🌦️</h3>
-<b>Live Weather</b><br>
-<sub>real-time data from OpenWeatherMap API</sub>
-</td>
-<td align="center" width="25%">
-<h3>👧</h3>
-<b>Animated Buddy</b><br>
-<sub>her look changes with the weather outside</sub>
-</td>
-<td align="center" width="25%">
-<h3>😉</h3>
-<b>Blinking Eyes</b><br>
-<sub>so she feels alive, not just a static picture</sub>
-</td>
-<td align="center" width="25%">
-<h3>🌡️</h3>
-<b>Temperature</b><br>
-<sub>displayed right alongside your buddy</sub>
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🖼️ Sneak Peek
+## Preview
 
 <div align="center">
 
 <table>
-<tr>
-<td align="center">
-<img src="assets/rainy-1.png" width="200"><br>
-<sub>🌧️ <b>rainy day mood</b></sub>
-</td>
-<td align="center">
-<img src="assets/night-1.png" width="200"><br>
-<sub>🌙 <b>night time</b></sub>
-</td>
-<td align="center">
-<img src="assets/night-2.png" width="200"><br>
-<sub>✨ <b>mid-blink!</b></sub>
-</td>
-</tr>
+  <tr>
+    <td align="center"><img src="assets/morning-1.png" width="180" alt="Morning"><br><b>Morning</b></td>
+    <td align="center"><img src="assets/cloudy-1.png" width="180" alt="Cloudy"><br><b>Cloudy</b></td>
+    <td align="center"><img src="assets/rainy-1.png" width="180" alt="Rainy"><br><b>Rainy</b></td>
+    <td align="center"><img src="assets/night-1.png" width="180" alt="Night"><br><b>Night</b></td>
+  </tr>
 </table>
 
 </div>
 
-<br>
+## Features
 
-## 🧁 The Story Behind It
+| Feature | Description |
+|:--|:--|
+| **Live weather data** | Fetches current conditions in real time from the OpenWeatherMap API |
+| **Weather-reactive character** | Character state switches between morning, cloudy, rainy and night themes |
+| **Idle animation** | Frame-based blinking animation for a more natural, lively feel |
+| **Temperature display** | Current temperature rendered directly in the interface |
+| **Native desktop app** | Runs as a standalone desktop application via Electron |
+| **Secure configuration** | API key kept in a local, git-ignored config file |
 
-<table>
-<tr>
-<td>
+## Tech Stack
 
-🎧 This was a **"vibe coding"** project — built in **VS Code**, experimenting and iterating as I went instead of planning every tiny detail first.
+| Layer | Technology |
+|:--|:--|
+| Desktop runtime | Electron.js |
+| Application logic | JavaScript (`main.js`, `renderer.js`) |
+| Interface | HTML5, CSS3 |
+| Data source | OpenWeatherMap API |
+| Asset design | Figma |
 
-🎨 Every character asset and animation frame was **hand-designed in Figma**.
-
-💻 It was my way of getting hands-on with **Electron** and seeing a real desktop app come to life on my own machine!
-
-</td>
-</tr>
-</table>
-
-> [!TIP]
-> 📹 **Want to see how she was made?** I documented the whole building process in a video — find it in my [Instagram highlights](https://www.instagram.com/aemi._.213) 💕
-
-<br>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| | Tool | What it does |
-|:---:|:---|:---|
-| ⚡ | **Electron.js** | packages everything as a desktop app |
-| 🧠 | **JavaScript** | app logic — `main.js` & `renderer.js` |
-| 🎨 | **HTML / CSS** | the cozy interface & styling |
-| 🌍 | **OpenWeatherMap API** | brings in real-time weather |
-| ✏️ | **Figma** | designing the character & animation frames |
-
-</div>
-
-<br>
-
-## 📂 Project Structure
+## How It Works
 
 ```
-🌸 WeatherCompanion/
-├── 📄 main.js            → Electron main process (creates the app window)
-├── 📄 renderer.js        → fetches weather + updates the character & UI
-├── 🏠 index.html         → the main interface
-├── 🎨 style.css          → all the pretty styling
-├── 🖼️ assets/            → character images & animation frames
-├── 📦 package.json       → dependencies & config
-└── 🔒 config.js          → your API key (not included — you make this!)
+OpenWeatherMap API ──► renderer.js ──► maps condition to character state ──► updates UI
+                                           (morning / cloudy / rainy / night)
 ```
 
-<br>
+1. `main.js` launches the Electron main process and creates the application window.
+2. `renderer.js` requests the current weather from the OpenWeatherMap API.
+3. The returned condition is mapped to a matching character state.
+4. The UI updates the character artwork and temperature, while the blink animation cycles between frames.
 
-## 🚀 Let's Run It!
+## Getting Started
 
-<table>
-<tr>
-<td>
+### Prerequisites
 
-**🍓 Step 1 — Clone the repo**
+- [Node.js](https://nodejs.org/) (includes npm)
+- A free API key from [OpenWeatherMap](https://openweathermap.org/api)
+
+### Installation
+
+**1. Clone the repository**
+
 ```bash
 git clone https://github.com/aemi6296-crypto/WeatherCompanion.git
-```
-
-**🍑 Step 2 — Hop into the folder**
-```bash
 cd WeatherCompanion
 ```
 
-**🍋 Step 3 — Install the goodies**
+**2. Install dependencies**
+
 ```bash
 npm install
 ```
 
-**🍏 Step 4 — Add your API key**
+**3. Configure your API key**
 
-Create a `config.js` file in the root folder:
+Create a `config.js` file in the project root:
+
 ```javascript
 const API_KEY = "your_api_key_here";
 module.exports = { API_KEY };
 ```
 
-**🫐 Step 5 — Say hi to your new buddy!**
+> [!NOTE]
+> `config.js` is listed in `.gitignore` so your API key is never committed to the repository.
+
+**4. Launch the app**
+
 ```bash
 npm start
 ```
 
-</td>
-</tr>
-</table>
+## Project Structure
 
-> [!IMPORTANT]
-> 🔐 `config.js` is intentionally left out of the repo (via `.gitignore`) to keep API keys private. Grab your own free key from [OpenWeatherMap](https://openweathermap.org/api) 🌤️
+```
+WeatherCompanion/
+├── assets/              # Character artwork and animation frames
+├── index.html           # Main application interface
+├── style.css            # Application styling
+├── main.js              # Electron main process — creates the window
+├── renderer.js          # Weather fetching and UI/character updates
+├── config.js            # Local API key (git-ignored, user-created)
+├── package.json         # Project metadata and dependencies
+├── package-lock.json    # Locked dependency versions
+└── LICENSE
+```
 
-<br>
+## Development Notes
 
-## 💌 A Little Note
+- Built iteratively in **VS Code** as an exploratory, hands-on Electron project.
+- All character artwork and animation frames were designed in **Figma**.
+- The full build process is documented in a video on [Instagram](https://www.instagram.com/aemi._.213) (see highlights).
 
-<table>
-<tr>
-<td>
+## Roadmap
 
-🌱 This project was made **for fun** and to practice building a real desktop application with Electron.
+- [ ] Additional weather states (snow, thunderstorm, fog)
+- [ ] Location search and saved cities
+- [ ] Multi-day forecast view
+- [ ] Packaged installers for Windows, macOS and Linux
 
-It's a sweet example of mixing an **external API** with a **playful, animated UI** — because who said weather apps have to be boring? 🌈
+## License
 
-</td>
-</tr>
-</table>
-
-<br>
+This project is distributed under the terms described in the [LICENSE](LICENSE) file.
 
 ---
 
 <div align="center">
 
-### ⭐ If she made you smile, leave a star! ⭐
+Developed by **[aemi6296-crypto](https://github.com/aemi6296-crypto)**
 
-<sub>made with 💖, ☕ and a lot of vibes by <a href="https://github.com/aemi6296-crypto">aemi</a></sub>
-
-☁️ 🌸 ☀️ 🌧️ 🌙 ✨
+If you found this project interesting, consider giving it a ⭐
 
 </div>
