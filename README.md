@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/morning-1.png" width="180" alt="Weather Companion character">
+<img src="assets/night-1.png" width="180" alt="Weather Companion character">
 
 # Weather Companion
 
