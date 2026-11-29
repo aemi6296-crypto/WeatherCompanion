@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/aemi6296-crypto/WeatherCompanion">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=7B68EE&center=true&vCenter=true&width=560&lines=☀️+She+wakes+up+with+the+sun;☁️+She+gets+moody+when+it's+cloudy;🌧️+She+feels+the+rain+with+you;🌙+She+stays+up+with+the+stars;👀+...and+yes%2C+she+blinks." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=7B68EE&center=true&vCenter=true&width=560&lines=She+wakes+up+with+the+sun;She+gets+moody+when+clouds+roll+in;She+feels+the+rain+with+you;She+stays+up+with+the+stars;...and+yes%2C+she+blinks" alt="She reacts to the weather - and yes, she blinks" />
   </a>
 </p>
 
